@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "DistroKid Auto Uploader",
+  "version": "0.1.0",
+  "description": "Auto-fill DistroKid track uploads with file names and composer info.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "DistroKid Auto Uploader"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://distrokid.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://distrokid.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DistroKid Auto Uploader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <img class="brand-image" src="assets/distrokid-banner.svg" alt="DistroKid banner" />
+    <h1>DistroKid Auto Uploader</h1>
+
+    <label class="label" for="files">Audio folder or files</label>
+    <input id="files" type="file" multiple webkitdirectory directory accept="audio/*,.wav,.mp3,.m4a,.flac,.aif,.aiff,.wma,.mp4,.ogg,.aac" />
+    <div class="hint">Select a folder to preserve order, or select multiple files.</div>
+
+    <label class="label" for="composer">Composer name (optional)</label>
+    <input id="composer" type="text" placeholder="e.g. Kim Yunha" />
+
+    <label class="label" for="titleRule">Title from filename</label>
+    <select id="titleRule">
+      <option value="basename" selected>Use filename without extension</option>
+      <option value="basename_spaces">Replace _ and - with spaces</option>
+    </select>
+
+    <label class="check">
+      <input id="autoCount" type="checkbox" checked />
+      Auto-set track count to file count
+    </label>
+
+    <button id="apply">Apply to DistroKid</button>
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg width="640" height="240" viewBox="0 0 640 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111316"/>
+      <stop offset="1" stop-color="#1B2127"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="80" y1="50" x2="560" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#33C17A" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#33C17A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="240" rx="26" fill="url(#bg)"/>
+  <rect x="24" y="24" width="592" height="192" rx="18" stroke="#2B323A" stroke-width="2"/>
+  <path d="M54 170C94 128 134 128 174 170" stroke="#33C17A" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="186" cy="170" r="8" fill="#33C17A"/>
+  <rect x="216" y="84" width="3" height="92" rx="1.5" fill="#2E3842"/>
+  <text x="248" y="122" fill="#EEF2F6" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">DistroKid</text>
+  <text x="248" y="158" fill="#9AA4AF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">AUTO UPLOADER</text>
+  <rect x="24" y="24" width="592" height="192" rx="18" fill="url(#shine)"/>
+</svg>
